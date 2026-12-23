@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "adii.dock",
+  "name": "Glass Dock",
+  "version": "1.0.0",
+  "author": "Adii9669",
+  "description": "Translucent Omarchy dock with hover magnification, app labels, and original app artwork.",
+  "kinds": [
+    "service"
+  ],
+  "entryPoints": {
+    "service": "Dock.qml"
+  },
+  "omarchy": {
+    "clonedFrom": "omarchy.dock"
+  }
+}
